@@ -59,8 +59,8 @@ function displayProducts(productsToDisplay) {
   <div class="product_card">
   <img src=${product.image} alt=${product.name}
   <h3><strong>${product.name}</strong></h3>
-  <p>$${product.price} 
-  <del>$${product.originalprice}</del></p>
+  <p><strong>$${product.price}</strong>
+  <del class="original_price">$${product.originalprice}</del></p>
   <P>⭐ ${product.rating} (${product.reviews} reviews)</p>
   <button class="add_to_cart" data-id="${product.id}">Add to cart</button>
   

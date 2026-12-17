@@ -219,6 +219,9 @@ main {
 /* .product_card p {
   color: green;
 } */
+ .original_price {
+  color: gray;
+ }
 
 .product_card button {
     width: 100%;
