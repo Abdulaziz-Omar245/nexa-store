@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <img src="icons8-shopping-bag-26.png" class="img" alt="image" />
+        <p>Panto Store</p>
+      </div>
+
+      <div class="nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Shop</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="Search_container">
+        <input type="text" id="SearchInputs" placeholder="Search products..." />
+      </div>
+
+      <div class="header_actions">
+        <img src="icons8-shopping-cart-24.png" alt="image" />
+        <span class="cart-count" id="cartCount">0</span>
+
+        <img src="icons8-profile-30.png" alt="image" />
+      </div>
+    </header>
+    
+    <div class="main_container">
+    
+    <main>
+      <section>
+        <div class="hero_section">
+          <span class="limited_time">Limited Time</span>
+          <h1>
+            Upgrade Your Style <br />
+            With <span class="Panto">Panto</span>
+          </h1>
+          <p>Modern.Affordable.Always in trend</p>
+
+          <input type="text" placeholder="Shop Now ➡" />
+        </div>
+      </section>
+
+      <section class="products">
+        <div class="product_header">
+          <h2>Our products</h2>
+
+          <select id="categoryFilter">
+            <option value="all">All Categories</option>
+          </select>
+        </div>
+
+        <div class="product_container" id="productContainer">
+          <!-- js will fit this -->
+        </div>
+      </section>
+
+      
+    </main>
+    <aside class="cart">
+      <div class="cart_header">
+        <div class="cart_heading">
+          <img src="icons8-cart-24.png" alt="image">
+          <p>Your Cart</p>
+        </div>
+
+        <span>✖</span>
+
+      </div>
+
+      <div class="cart_item" id="cartItems">
+        <!-- js inserts cart details -->
+
+      </div>
+
+      <div class="cart_total">
+        <h3>Total</h3>
+        <span id="cartTotal">$0.00</span>
+      </div>
+
+      
+
+        <button class="checkout_btn">
+          Proceed to checkout  ➡
+        </button>
+      
+      
+
+    </aside>
+    
+    </div>
+    <section class="footer">
+        <div class="footer_item">
+          <img src="icons8-truck-48.png" alt="image" />
+          <div class="description">
+            <h3>Free Shipping</h3>
+            <p>On orders over $50</p>
+          </div>
+        </div>
+
+        <div class="footer_item">
+          <img src="icons8-protect-50.png" alt="img" />
+          <div>
+            <h3>Secure Payment</h3>
+            <span>Your information is safe</span>
+          </div>
+        </div>
+
+        <div class="footer_item">
+          <img src="icons8-headset-48.png" alt="image" />
+          <div>
+            <h3>24/7 Support</h3>
+            <p>We're here to help</p>
+          </div>
+        </div>
+
+        <div class="footer_item">
+          <h3>Follow Us</h3>
+          <div>
+            <img src="icons8-facebook-24.png" alt="img" />
+            <img src="icons8-x-24.png" alt="img" />
+            <img src="icons8-instagram-24.png" alt="img" />
+            <img src="icons8-youtube-24.png" alt="img" />
+          </div>
+        </div>
+      </section>
+<script src="script.js"></script> 
+  </body>
+</html>
