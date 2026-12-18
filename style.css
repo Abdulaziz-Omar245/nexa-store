@@ -1,7 +1,7 @@
-body {
+/* body {
   width: 80%;
   margin: auto;
-}
+} */
 
 .header {
     display: flex;
@@ -70,6 +70,18 @@ body {
    
     
 }
+.shop_now {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+    color: white;
+    background-color: rgb(26, 44, 26);
+    border: none;
+    border-radius: 1rem;
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+}
+
 main {
     flex: 1;
     min-width: 0;
@@ -183,15 +195,22 @@ main {
     align-items: center;
     /* gap: 1rem; */
 }
-.checkout_btn {
-    display: block;
+
+   .checkout_btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
     margin: 1rem auto;
     color: white;
     background-color: rgb(24, 56, 24);
     border: none;
     padding: 1rem;
     border-radius: 1rem;
+    cursor: pointer;
 }
+
 
 .product_container {
     display: flex;
@@ -320,8 +339,45 @@ main {
 
   /* Main content and cart */
   .main_container {
-    gap: 1rem;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2rem;
   }
+  /* Products */
+
+.product_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.product_container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.product_card {
+  width: 12rem;
+  min-height: 30rem;
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 0.8rem;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.product_card img {
+  width: 100%;
+  height: 12rem;
+  object-fit: contain;
+}
 
   .cart {
     width: 15rem;
@@ -434,6 +490,42 @@ main {
   .product_card img {
     width: 100%;
     height: 12rem;
+    object-fit: contain;
+  }
+
+  .cart_product {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .cart_details {
+    flex: 0 0 8rem;
+    width: 8rem;
+  }
+  .cart_image img {
+    width: 100%;
+    height: 10rem;
+    object-fit: contain;
+  }
+  .cart_details {
+    flex: 1;
+    min-width: 0;
+  }
+  .delete_btn {
+   flex: 0 0 3rem;
+   width: 3rem;
+   height: 3rem;
+   padding: 0;
+   margin: 0;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+  }
+  .delete_btn img {
+    width: 100%;
+    height: 100%;
     object-fit: contain;
   }
 

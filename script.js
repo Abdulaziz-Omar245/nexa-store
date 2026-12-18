@@ -57,7 +57,7 @@ function displayProducts(productsToDisplay) {
   productsToDisplay.forEach(function (product) {
   productContainer.innerHTML += `
   <div class="product_card">
-  <img src=${product.image} alt=${product.name}
+  <img src=${product.image} alt=${product.name}>
   <h3><strong>${product.name}</strong></h3>
   <p><strong>$${product.price}</strong>
   <del class="original_price">$${product.originalprice}</del></p>
@@ -139,7 +139,7 @@ cart.forEach((product) => {
       <button class="increase_quantity" data-id="${product.id}">+</button>
       </div>
       </div>
-      <button class="delete_btn"><img src="icons8-delete-32.png"</button>
+      <button class="delete_btn" data-id="${product.id}"><img src="icons8-delete-32.png" alt="Delete"</button>
       
       </div>
   `;
@@ -185,6 +185,33 @@ decreaseButtons.forEach(function(button) {
 });
 }
 displayCart()
+
+
+
+
+// DELETE BUTTON EVENT LISTENER
+
+cartItems.addEventListener("click", function(event) {
+
+  let deleteButton = event.target.closest(".delete_btn");
+
+  if (!deleteButton) return;
+
+  let productId = Number(deleteButton.dataset.id);
+
+  let productIndex = cart.findIndex(function(product) {
+    return product.id === productId;
+  });
+
+  if (productIndex !== -1) {
+    cart.splice(productIndex, 1);
+  }
+
+  displayCart();
+  updateCartCount();
+  updateCartTotal();
+
+});
 
 searchInputs.addEventListener("input", function() {
 
