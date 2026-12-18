@@ -139,7 +139,7 @@ cart.forEach((product) => {
       <button class="increase_quantity" data-id="${product.id}">+</button>
       </div>
       </div>
-      <button class="delete_btn" data-id="${product.id}"><img src="icons8-delete-32.png" alt="Delete"</button>
+      <button class="delete_btn" data-id="${product.id}"><img src="icons8-delete-32.png" alt="Delete"></button>
       
       </div>
   `;
