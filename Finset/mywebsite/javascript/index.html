@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexa Store</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="#" class="logo">Nexa<span>Store</span></a>
+
+        <nav class="navbar">
+            <a href="#">Home</a>
+            <a href="#products">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="cart_icon">
+            <button id="cartButton">
+                Cart (<span id="cartCount">0</span>)
+            </button>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero_content">
+            <h1>Discover Your Next Favorite Product</h1>
+            <p>Explore quality products at affordable prices.</p>
+            <a href="#products" class="shop_button">Shop Now</a>
+        </div>
+    </section>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Products Section -->
+        <section class="products_section" id="products">
+
+            <div class="section_heading">
+                <h2>Our Products</h2>
+                <p>Explore our latest collection.</p>
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="product_controls">
+
+                <div class="search_container">
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search products..."
+                    >
+                    <button id="searchButton">Search</button>
+                </div>
+
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="fashion">Fashion</option>
+                    <option value="accessories">Accessories</option>
+                    <option value="home">Home</option>
+                </select>
+
+            </div>
+
+            <!-- JavaScript will display products here -->
+            <div class="product_container" id="productContainer">
+                
+            </div>
+
+        </section>
+
+
+        <!-- Shopping Cart Section -->
+        <section class="cart_section" id="cart">
+
+            <div class="section_heading">
+                <h2>Your Shopping Cart</h2>
+                <p>Review the products you've selected.</p>
+            </div>
+
+            <div class="cart_items" id="cartItems">
+                <p>Your cart is currently empty.</p>
+            </div>
+
+            <div class="cart_summary">
+                <h3>Total: $<span id="cartTotal">0.00</span></h3>
+                <button id="checkoutButton">Checkout</button>
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about_section" id="about">
+            <h2>About Nexa Store</h2>
+            <p>
+                We bring you quality products, great value,
+                and a simple shopping experience.
+            </p>
+        </section>
+
+
+        <!-- Newsletter Section -->
+        <section class="newsletter" id="contact">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to receive updates about our latest products.</p>
+
+            <form id="newsletterForm">
+                <input
+                    type="email"
+                    id="newsletterEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Nexa Store. All rights reserved.</p>
+    </footer>
+
+ <script src="script.js" defer></script>
+</body>
+</html>
